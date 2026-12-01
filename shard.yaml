@@ -1,0 +1,11 @@
+shard-spec: "0.4.0"
+shard: "@nuucognition/lattice"
+id: b4032b4d-e910-4144-a101-d19dad1ab10b
+source:
+  id: 84c2149f-bef2-406f-aa2a-9125dace2164
+version: "0.3.0"
+name: Lattice
+shorthand: lat
+description: "Read, write, and change NUU Lattice data with the lattice CLI, in the terminal and through the NUU MCP: the data model, every command, grids and sheets, the local home and the lattice archive, recipes for agents, and the safe ways to use them"
+dependencies:
+  "@nuucognition/flint": ""
